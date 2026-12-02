@@ -1,0 +1,47 @@
+Student Management Microservices
+
+A Java Spring Boot based Microservices project that manages Students and Courses using REST APIs.
+
+Technologies Used
+
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- MySQL
+- Spring Cloud Netflix Eureka
+- Spring Cloud Gateway
+- Maven
+- Postman
+
+Microservices Architecture
+
+1. Eureka Server – Service Discovery
+2. Student Service – Student management
+3. Course Service – Course management
+4. API Gateway – Central entry point for API requests
+
+Port Configuration
+
+Service| Port
+Eureka Server| 8761
+Student Service| 8081
+Course Service| 8082
+API Gateway| 8080
+
+API Testing
+
+- Student API: "http://localhost:8080/students/1"
+- Course API: "http://localhost:8080/courses"
+
+How to Run
+
+1. Start Eureka Server.
+2. Start Course Service.
+3. Start Student Service.
+4. Start API Gateway.
+5. Test APIs using Postman.
+
+Project Status
+
+Successfully developed and tested using Postman. API Gateway and Eureka Service Discovery are working.
